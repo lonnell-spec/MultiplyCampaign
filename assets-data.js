@@ -12,6 +12,7 @@ const ASSETS = {
     { name:'Square · 1:1',  ratio:'sq',       url: THUMB_BASE + 'in-christ-1x1.jpg',  size:'239KB', thumb: THUMB_BASE + 'in-christ-1x1.jpg' },
   ],
   'ig-post':    [
+    { name:'Christmas at 2819 · God With Us', ratio:'portrait', url: THUMB_BASE + 'christmas-god-with-us-post.jpg', size:'1.4MB', thumb: THUMB_BASE + 'christmas-god-with-us-post.jpg' },
     { name:'One Invite',               ratio:'portrait', url: THUMB_BASE + 'one-invite-post.jpg',        size:'1.3MB', thumb: THUMB_BASE + 'one-invite-post.jpg' },
     { name:'Community Becomes Family', ratio:'portrait', url: THUMB_BASE + 'community-family-post.jpg',  size:'1.2MB', thumb: THUMB_BASE + 'community-family-post.jpg' },
   ],
@@ -24,6 +25,8 @@ const ASSETS = {
     { name:'Community Becomes Family', ratio:'vrt', url: THUMB_BASE + 'community-family-story.jpg', size:'1.7MB', thumb: THUMB_BASE + 'community-family-story.jpg' },
   ],
   'tt-video':   [
+    { name:'Sunday Invite · See You Sunday', ratio:'vrt', url: VIDEO_BASE + 'sunday-invite-02.mp4', size:'5MB · 0:26', thumb: THUMB_BASE + 'sunday-invite-02-thumb.jpg' },
+    { name:'Marvel · Worship', ratio:'vrt', url: VIDEO_BASE + 'marvel.mp4', size:'10MB · 0:52', thumb: THUMB_BASE + 'marvel-thumb.jpg' },
     { name:'On the Line · One Word', ratio:'vrt', url: VIDEO_BASE + 'on-the-line.mp4',    size:'6MB · 0:16',    thumb: THUMB_BASE + 'on-the-line-thumb.jpg' },
     { name:'The Cross · Reel',       ratio:'vrt', url: VIDEO_BASE + 'the-cross-reel.mp4', size:'6MB · 0:32', thumb: THUMB_BASE + 'the-cross-reel-thumb.jpg' },
     { name:'Sunday Invite',     ratio:'vrt', url: VIDEO_BASE + 'sunday-invite-01.mp4',   size:'38MB · 1:12', thumb: THUMB_BASE + 'sunday-invite-01-thumb.jpg' },
@@ -34,6 +37,7 @@ const ASSETS = {
     { name:'FCA Bible Study 5', ratio:'vrt', url: VIDEO_BASE + 'fca-bible-study-05.mp4', size:'27MB · 1:15', thumb: THUMB_BASE + 'fca-bible-study-05-thumb.jpg' },
   ],
   'fb-post':    [
+    { name:'Christmas at 2819 · God With Us', ratio:'portrait', url: THUMB_BASE + 'christmas-god-with-us-post.jpg', size:'1.4MB', thumb: THUMB_BASE + 'christmas-god-with-us-post.jpg' },
     { name:'One Invite',               ratio:'portrait', url: THUMB_BASE + 'one-invite-post.jpg',        size:'1.3MB', thumb: THUMB_BASE + 'one-invite-post.jpg' },
     { name:'Community Becomes Family', ratio:'portrait', url: THUMB_BASE + 'community-family-post.jpg',  size:'1.2MB', thumb: THUMB_BASE + 'community-family-post.jpg' },
   ],
@@ -45,14 +49,20 @@ const ASSETS = {
     { name:'This Is 2819', ratio:'lnd', url: VIDEO_BASE + 'this-is-2819.mp4', size:'6MB · 0:30', thumb: THUMB_BASE + 'this-is-2819-thumb.jpg' },
   ],
   'vid-shorts':   [
+    { name:'Sunday Invite · See You Sunday', ratio:'vrt', url: VIDEO_BASE + 'sunday-invite-02.mp4', size:'5MB · 0:26', thumb: THUMB_BASE + 'sunday-invite-02-thumb.jpg' },
+    { name:'Marvel · Worship', ratio:'vrt', url: VIDEO_BASE + 'marvel.mp4', size:'10MB · 0:52', thumb: THUMB_BASE + 'marvel-thumb.jpg' },
     { name:'On the Line · One Word', ratio:'vrt', url: VIDEO_BASE + 'on-the-line.mp4',      size:'6MB · 0:16',  thumb: THUMB_BASE + 'on-the-line-thumb.jpg' },
     { name:'The Cross · Reel',       ratio:'vrt', url: VIDEO_BASE + 'the-cross-reel.mp4',   size:'6MB · 0:32',  thumb: THUMB_BASE + 'the-cross-reel-thumb.jpg' },
     { name:'Sunday Invite',          ratio:'vrt', url: VIDEO_BASE + 'sunday-invite-01.mp4', size:'38MB · 1:12', thumb: THUMB_BASE + 'sunday-invite-01-thumb.jpg' },
   ],
   'vid-stories':  [
+    { name:'Pastor Philip’s Birthday', ratio:'lnd', url: VIDEO_BASE + 'pastor-philip-birthday.mp4', size:'25MB · 1:30', thumb: THUMB_BASE + 'pastor-philip-birthday-thumb.jpg' },
     { name:'Maurice’s Story',          ratio:'lnd', url: VIDEO_BASE + 'story-maurice.mp4',           size:'16MB · 1:19',           thumb: THUMB_BASE + 'story-maurice-thumb.jpg' },
     { name:'Pierre’s Story',           ratio:'lnd', url: VIDEO_BASE + 'story-pierre.mp4',            size:'13MB · 1:02',            thumb: THUMB_BASE + 'story-pierre-thumb.jpg' },
     { name:'No Turning Back · Baptism', ratio:'lnd', url: VIDEO_BASE + 'baptism-no-turning-back.mp4', size:'29MB · 1:20', thumb: THUMB_BASE + 'baptism-no-turning-back-thumb.jpg' },
+  ],
+  'vid-christmas': [
+    { name:'2819 × REYNA · Christmas', ratio:'lnd', url: VIDEO_BASE + 'reyna-christmas.mp4', size:'11MB · 0:49', thumb: THUMB_BASE + 'reyna-christmas-thumb.jpg' },
   ],
   'vid-cross':    [
     { name:'The Cross · Film', ratio:'lnd', url: VIDEO_BASE + 'the-cross-film.mp4', size:'38MB · 1:53', thumb: THUMB_BASE + 'the-cross-film-thumb.jpg' },
@@ -82,10 +92,12 @@ const ASSETS = {
     { name:'Community Becomes Family', ratio:'portrait', url: THUMB_BASE + 'community-family-post.jpg',  size:'1.2MB', thumb: THUMB_BASE + 'community-family-post.jpg' },
   ],
   'dd-video':    [
+    { name:'Sunday Invite · See You Sunday', ratio:'vrt', url: VIDEO_BASE + 'sunday-invite-02.mp4', size:'5MB · 0:26', thumb: THUMB_BASE + 'sunday-invite-02-thumb.jpg' },
     { name:'2819 Pop-Ups · Digital Disciples', ratio:'lnd', url: VIDEO_BASE + 'digital-popups.mp4', size:'22MB · 1:05', thumb: THUMB_BASE + 'digital-popups-thumb.jpg' },
     { name:'Sunday Invite', ratio:'vrt', url: VIDEO_BASE + 'sunday-invite-01.mp4', size:'38MB · 1:12', thumb: THUMB_BASE + 'sunday-invite-01-thumb.jpg' },
   ],
   'invite-graphics': [
+    { name:'One Invite · Spread the Gospel', ratio:'lnd', url: THUMB_BASE + 'invite-one-life-02.jpg', size:'570KB', thumb: THUMB_BASE + 'invite-one-life-02.jpg' },
     { name:'One Invite Can Change a Life', ratio:'lnd', url: THUMB_BASE + 'invite-one-life.jpg',     size:'164KB', thumb: THUMB_BASE + 'invite-one-life.jpg' },
     { name:'Serve M25 · Month of Service', ratio:'lnd', url: THUMB_BASE + 'invite-serve-m25.jpg',    size:'304KB', thumb: THUMB_BASE + 'invite-serve-m25.jpg' },
     { name:'Baptism Sunday · Aug 23',      ratio:'lnd', url: THUMB_BASE + 'invite-baptism.jpg',      size:'311KB', thumb: THUMB_BASE + 'invite-baptism.jpg' },
